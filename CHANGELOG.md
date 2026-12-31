@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.14 — 2026-12-31
+- Register checked line by line against the work log: 40 projects (was 37).
+- Added: P-27 El Ferdous site report, and a new group of technical office rough-in reports, P-38 West Golf, P-39 and P-40.
+- Bel Air was listed twice (P-27 and P-32); it is now one row, P-32, covering its three visits from September to November.
+- P-29 KNX villa corrected to the work log: 32 ground-floor lighting circuits traced and five 24-channel actuators; the shutters and the first-floor circuit addressing are listed as a later phase, not as done.
+- P-37 filled in and its date corrected to November (final handover 26 Nov).
+- P-18 and P-19 updated with their November and December visits.
+- Link preview and both covers show 40 projects (og:image ?v=7).
+
 ## v3.13 — 2026-12-31
 - Link preview and both covers updated: title line "SMART HOME & KNX ENGINEER · OPEN TO WORK", 37 projects, Alexandria → Luxor (og:image ?v=6).
 - Latest sites: new card for P-35, the apartment closed with a signed final handover on 17 December.
