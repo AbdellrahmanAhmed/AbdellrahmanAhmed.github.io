@@ -1,6 +1,6 @@
 # Eng. Abdelrahman Ahmed Abdeldaim — Portfolio
 
-Personal portfolio of **Eng. Abdelrahman Ahmed Abdeldaim (ABDO L SA3!DY)**, Technical Site Engineer (smart homes & automation) at ERA Solutions.
+Personal portfolio of **Eng. Abdelrahman Ahmed Abdeldaim (ABDO L SA3!DY)**, Smart Home & KNX Engineer, open to work.
 
 Live: https://abdellrahmanahmed.github.io/
 
@@ -8,7 +8,7 @@ Live: https://abdellrahmanahmed.github.io/
 
 | Version | Path | Description |
 |---|---|---|
-| v3.11 (current) | `/` | Training, probation and current role with the position under each; November projects P-29 to P-34 |
+| v3.13 (current) | `/` | Open to work; 37 projects from May to December 2026 (P-01 to P-37), KNX on site, Hikvision HCSA certificates |
 | v2.0.0 (archived) | [`/v2/`](https://abdellrahmanahmed.github.io/v2/) | Single-file bilingual (English / Arabic) page focused on wireless smart home field work |
 | v1.0.0 (archived) | [`/v1/`](https://abdellrahmanahmed.github.io/v1/) | Original Flutter web portfolio, kept as built in March 2025 |
 

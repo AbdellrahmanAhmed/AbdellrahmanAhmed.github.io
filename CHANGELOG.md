@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.13 — 2026-12-31
+- Link preview and both covers updated: title line "SMART HOME & KNX ENGINEER · OPEN TO WORK", 37 projects, Alexandria → Luxor (og:image ?v=6).
+- Latest sites: new card for P-35, the apartment closed with a signed final handover on 17 December.
+- Systems, KNX card: the New Cairo villa (P-29) added after the first on-site device.
+- Wording: nothing on the page or in the README reads as a current job at ERA Solutions; the three periods are described as periods, and ERA Suite as a tool built for the company.
+- P-29 and P-34 register rows now match their current status wording.
+
 ## v3.12 — 2026-12-31
 - Open to work: hero label now "Open to work · Smart Home & KNX Engineer · available on short notice"; page description and link-preview title updated; a line in Contact says he is open to new roles in smart homes, KNX and ELV; the company row was removed from Contact.
 - WhatsApp stays on +20 103 268 2432.
@@ -9,7 +16,7 @@
 - Totals: 37 register projects, 45+ IP cameras. The link preview image and the two covers still show the November figures.
 
 ## v3.11 update — 2026-11-28
-- New "KNX field projects" block at the top of the KNX section, with a full card for P-29: Private Villa — KNX Wired Smart Home (New Cairo), code VIL-ESM-001, in progress (ground- and first-floor lighting live, roof and garden pending): role, tools, summary, highlights, on-site challenges and a plate (155 group addresses, 64 lighting circuits, 6 keypad buttons, 6 shutters).
+- New "KNX field projects" block at the top of the KNX section, with a full card for P-29: Private Villa — KNX Wired Smart Home (New Cairo), in progress (ground- and first-floor lighting live, roof and garden pending): role, tools, summary, highlights, on-site challenges and a plate (155 group addresses, 64 lighting circuits, 6 keypad buttons, 6 shutters).
 - The older short P-29 cards in Latest sites and in the KNX grid were removed so the project appears once in full; its register row now matches the card.
 - "Now" card: 1 site handed over, 5 in progress.
 
