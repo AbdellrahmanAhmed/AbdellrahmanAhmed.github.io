@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.15 — 2026-12-31
+- Two ways in, right under the numbers: "Hire me" (one proof each for field work, KNX, technical office and software, and a button to ask for the CV) and "Smart home services". Contact carries the same two buttons.
+- Numbers that add up: 40 = 17 + 11 + 9 projects in the three periods + 3 technical office reports. 32 are on site and 8 are technical office output (P-20 to P-23, P-27, P-38 to P-40). The probation card now shows its 11 register projects; the old "9 installation sites" was a work log count that could not be matched to the register rows.
+- Project register: one line per project, details on tap, grouped by period, with filters (on site, technical office, KNX, wireless control, cameras, networks, intercom and locks, voice and audio). No project was removed.
+- "Latest sites" is now "Featured projects": shorter text and a result on each card.
+- Problems solved: six up front and seven folded. The smaller tools and half of the technical writing list are folded the same way.
+- Software: real ERA Suite screens with demo data (in `/shots/`, loaded only when the visitor reaches them), a direct link to the survey tool, and a status label on the main tools.
+- Wording: CCTV and intercom no longer share the label "Security"; KNX, ETS6, PoE, NVR, ELV, OCR and DND are explained in place; long paragraphs split; one spelling for Latin words after the Arabic article; the two languages are separated in the source, so search engines and AI readers no longer see them glued together.
+- Phones: section links under the header, and a page about a quarter shorter.
+
 ## v3.14 — 2026-12-31
 - Register checked line by line against the work log: 40 projects (was 37).
 - Added: P-27 El Ferdous site report, and a new group of technical office rough-in reports, P-38 West Golf, P-39 and P-40.
