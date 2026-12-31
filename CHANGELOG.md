@@ -7,7 +7,7 @@
 - "Latest sites" is now "Featured projects": shorter text and a result on each card.
 - Problems solved: six up front and seven folded. The smaller tools and half of the technical writing list are folded the same way.
 - Software: real ERA Suite screens with demo data (in `/shots/`, loaded only when the visitor reaches them), a direct link to the survey tool, and a status label on the main tools.
-- Wording: CCTV and intercom no longer share the label "Security"; KNX, ETS6, PoE, NVR, ELV, OCR and DND are explained in place; long paragraphs split; one spelling for Latin words after the Arabic article; the two languages are separated in the source, so search engines and AI readers no longer see them glued together.
+- Wording: CCTV and intercom no longer share the label "Security"; KNX, ETS6, PoE, NVR, ELV, OCR and DND are explained in place; long paragraphs split; one spelling for Latin words after the Arabic article; names, skills and the two languages are separated in the source, so search engines and AI readers no longer see them glued together.
 - Phones: section links under the header, and a page about a quarter shorter.
 
 ## v3.14 — 2026-12-31
