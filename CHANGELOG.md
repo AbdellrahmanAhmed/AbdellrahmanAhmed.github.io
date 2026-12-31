@@ -5,6 +5,7 @@
 - Latest sites: new card for P-35, the apartment closed with a signed final handover on 17 December.
 - Systems, KNX card: the New Cairo villa (P-29) added after the first on-site device.
 - Wording: nothing on the page or in the README reads as a current job at ERA Solutions; the three periods are described as periods, and ERA Suite as a tool built for the company.
+- Phones: the hero label keeps its dot on the same line as the text; the third period card no longer carries a "live" dot.
 - P-29 and P-34 register rows now match their current status wording.
 
 ## v3.12 — 2026-12-31
