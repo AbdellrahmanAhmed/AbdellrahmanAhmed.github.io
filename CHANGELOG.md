@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.12 — 2026-12-31
+- Open to work: hero label now "Open to work · Smart Home & KNX Engineer · available on short notice"; page description and link-preview title updated; a line in Contact says he is open to new roles in smart homes, KNX and ELV; the company row was removed from Contact.
+- New WhatsApp number +20 151 522 8841 on every WhatsApp button and in Contact.
+- Hikvision HCSA certificates (Access Control and Video Intercom, Dec 2026) added to credentials and skills.
+- December projects from the CV work: P-35 apartment handed over with a signed final letter (17 Dec), P-36 villa installation led with two technicians, P-37 apartment closed with a signed final letter; P-33 Swan Lake updated with the December installation; P-30 Palm Hills with the after-handover fixes.
+- Site engineer card renamed "Site engineer period": 9 projects (P-29 to P-37), 3 signed final handovers, 4 rough-in reports. "In progress" labels removed; the P-29 KNX card no longer shows its villa code.
+- Totals: 37 register projects, 45+ IP cameras. The link preview image and the two covers still show the November figures.
+
 ## v3.11 update — 2026-11-28
 - New "KNX field projects" block at the top of the KNX section, with a full card for P-29: Private Villa — KNX Wired Smart Home (New Cairo), code VIL-ESM-001, in progress (ground- and first-floor lighting live, roof and garden pending): role, tools, summary, highlights, on-site challenges and a plate (155 group addresses, 64 lighting circuits, 6 keypad buttons, 6 shutters).
 - The older short P-29 cards in Latest sites and in the KNX grid were removed so the project appears once in full; its register row now matches the card.
