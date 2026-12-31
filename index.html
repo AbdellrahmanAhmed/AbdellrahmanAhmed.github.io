@@ -109,7 +109,7 @@ bdi{unicode-bidi:isolate}
 @media (max-width:860px){.nav-links{display:none}.nav-act{margin-inline-start:auto}}
 
 /* ---------- hero ---------- */
-.hero{padding-block:clamp(40px,7vw,96px) clamp(32px,5vw,64px)}
+.hero{padding-block:clamp(40px,7vw,96px) clamp(32px,5vw,64px);overflow-x:clip}  /* the turning ring must not widen the page */
 .hero-grid>*{min-width:0}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
 .eyebrow{display:flex;gap:14px;align-items:baseline;color:var(--muted)}
@@ -275,7 +275,7 @@ main{position:relative}
 /* tools */
 .tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .tool{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.tool.lead-tool{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px 32px;border-color:color-mix(in srgb,var(--copper) 45%,var(--line))}
+.tool.lead-tool{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;border-color:color-mix(in srgb,var(--copper) 45%,var(--line))}
 .tool h3{font-size:var(--step-1);font-weight:600;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .tool p{color:var(--muted)}
 .stack{font-family:var(--font-mono);font-size:.74rem;color:var(--copper);letter-spacing:.03em;margin-top:auto}
@@ -284,7 +284,7 @@ main{position:relative}
 .link svg{width:14px;height:14px}
 :root[dir="rtl"] svg.arr{transform:scaleX(-1)}
 .tool.span{grid-column:1/-1}
-@media (max-width:860px){.tools{grid-template-columns:1fr}.tool.lead-tool{grid-template-columns:1fr}}
+@media (max-width:860px){.tools{grid-template-columns:1fr}}
 
 /* R&D */
 .rnd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -489,9 +489,7 @@ summary::-webkit-details-marker{display:none}
 .morefix[open]>summary{margin-bottom:16px}
 .more+.morefix,.docs+.morefix{margin-top:16px}
 
-.tool.lead-tool{align-items:start}
 .lt{display:flex;flex-direction:column;gap:12px;min-width:0}
-.lk{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .tool .pill{font-weight:500}
 .tool p.sm{color:var(--muted)}
 .shots{grid-column:1/-1;display:flex;gap:14px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding-bottom:6px}
@@ -505,7 +503,18 @@ summary::-webkit-details-marker{display:none}
 .tools+.subh{margin-top:clamp(40px,6vw,64px)}
 .more .row{grid-template-columns:minmax(0,1fr) minmax(0,2.4fr) minmax(0,1fr);padding-block:15px}
 .more .stack{margin:0}
-@media (max-width:860px){.shots figure{min-width:calc(var(--r)*230px)}.more .row{grid-template-columns:1fr}.lk{flex-direction:row;flex-wrap:wrap;gap:10px 22px}}
+@media (max-width:860px){.shots figure{min-width:calc(var(--r)*230px)}.more .row{grid-template-columns:1fr}}
+
+/* back to top, bottom centre, shown after the first screen */
+.up{position:fixed;z-index:19;inset-inline:0;margin-inline:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:46px;height:46px;padding:0;display:grid;place-items:center;border-radius:50%;background:var(--panel);color:var(--copper);border:1px solid color-mix(in srgb,var(--copper) 40%,var(--line));box-shadow:0 6px 18px rgba(0,0,0,.28);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+.up.on{opacity:1;visibility:visible;transform:none}
+.up:hover{border-color:var(--copper);background:var(--panel-2)}
+.up svg{width:22px;height:22px}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.toast{bottom:calc(74px + env(safe-area-inset-bottom,0px))}
+footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+@media (prefers-reduced-motion: reduce){.up{transition:none}}
+@media print{.up{display:none}}
 </style>
 
 </head>
@@ -520,6 +529,7 @@ summary::-webkit-details-marker{display:none}
     <symbol id="i-be" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6.5h4.2a2.6 2.6 0 0 1 0 5.2H3.5zM3.5 11.7h4.8a2.9 2.9 0 0 1 0 5.8H3.5zM3.5 6.5v11"/><path d="M14 13.6h6.4a3.2 3.2 0 1 0-.9 2.6M14.6 7.5h4.8"/></g></symbol>
     <symbol id="i-arr" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 12.5l6-6 6 6M6 18.5l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></g></symbol>
   </defs>
 </svg>
@@ -590,8 +600,8 @@ summary::-webkit-details-marker{display:none}
 
       <div class="stats">
         <div class="stat"><div class="n">40</div>
-          <p data-l="en">logged projects since May 2026: 32 on site, 8 in the technical office</p>
-          <p data-l="ar">مشروعًا مسجلًا منذ مايو 2026: 32 بالموقع و8 بالمكتب الفني</p></div>
+          <p data-l="en">logged projects since May 2026: 33 on site, 7 in the technical office</p>
+          <p data-l="ar">مشروعًا مسجلًا منذ مايو 2026: 33 بالموقع و7 بالمكتب الفني</p></div>
         <div class="stat"><div class="n">200+</div>
           <p data-l="en">devices installed and programmed</p>
           <p data-l="ar">جهاز تم تركيبه وبرمجته</p></div>
@@ -754,7 +764,7 @@ summary::-webkit-details-marker{display:none}
           <small class="pos"><span data-l="en">Technical Office Engineer</span> <span data-l="ar">مهندس مكتب فني</span></small>
           <p class="when"><span data-l="en">28 July to 21 October 2026</span> <span data-l="ar">28 يوليو إلى 21 أكتوبر 2026</span></p>
           <div class="per-n">
-            <div><b>11</b> <span data-l="en">projects: 6 on site, 5 technical office</span> <span data-l="ar">مشروعًا: 6 بالموقع و5 بالمكتب الفني</span></div>
+            <div><b>11</b> <span data-l="en">projects: 7 on site, 4 technical office</span> <span data-l="ar">مشروعًا: 7 بالموقع و4 بالمكتب الفني</span></div>
             <div><b>175</b> <span data-l="en">tasks logged</span> <span data-l="ar">مهمة مسجلة</span></div>
             <div><b>3</b> <span data-l="en">internal tools put to use</span> <span data-l="ar">أدوات داخلية دخلت الخدمة</span></div>
           </div>
@@ -837,14 +847,14 @@ summary::-webkit-details-marker{display:none}
 
         <article class="case" id="p20">
           <div class="case-body">
-            <div class="case-meta"><span class="pill">P-20</span> <span class="pill"><span data-l="en">Technical office</span> <span data-l="ar">مكتب فني</span></span> <span class="pill">Zigbee 3.0</span> <span class="pill"><span data-l="en">Hotel</span> <span data-l="ar">فندقي</span></span></div>
+            <div class="case-meta"><span class="pill">P-20</span> <span class="pill"><span data-l="en">Technical office + rough-in visit</span> <span data-l="ar">مكتب فني + زيارة تأسيس</span></span> <span class="pill">Zigbee 3.0</span> <span class="pill"><span data-l="en">Hotel</span> <span data-l="ar">فندقي</span></span></div>
             <h3><span data-l="en">Smart hotel rooms, Luxor</span> <span data-l="ar">غرف فندقية ذكية، الأقصر</span></h3>
             <p data-l="en">A room-by-room Zigbee design, handed to the site electrician as wiring sheets.</p>
             <p data-l="ar">تصميم Zigbee لكل غرفة، يُسلّم لكهربائي الموقع على هيئة لوحات توصيل.</p>
             <ul>
               <li><span data-l="en">The inside Do Not Disturb (DND) panel tested on the device and its terminals mapped: L1 clean the room, L2 wait, L3 do not disturb</span> <span data-l="ar">تجربة لوحة عدم الإزعاج (DND) الداخلية على الجهاز وتحديد أطرافها: L1 تنظيف الغرفة، L2 انتظر، L3 عدم الإزعاج</span></li>
               <li><span data-l="en">Datasheets for both DND panels and a MOES 3-gang switch, with its wiring diagram</span> <span data-l="ar">داتا شيت للوحتي DND وسويتش MOES 3 جانج بمخطط التوصيل</span></li>
-              <li><span data-l="en">A rough-in checklist with signature boxes</span> <span data-l="ar">تشيك ليست تأسيس بخانات توقيع</span></li>
+              <li><span data-l="en">A rough-in visit to the site, and a rough-in checklist with signature boxes</span> <span data-l="ar">زيارة تأسيس للموقع، وتشيك ليست تأسيس بخانات توقيع</span></li>
             </ul>
             <p class="res"><b><span data-l="en">Result</span> <span data-l="ar">النتيجة</span></b> <span data-l="en">Every room follows the same layout, so the electrician can repeat it without a visit per room.</span> <span data-l="ar">كل الغرف بنفس التوزيع، فيكررها الكهربائي دون زيارة لكل غرفة.</span></p>
           </div>
@@ -858,11 +868,11 @@ summary::-webkit-details-marker{display:none}
       </div>
 
       <h3 class="subh mono" id="register-h"><span data-l="en">Project register · May to December 2026</span> <span data-l="ar">سجل المشاريع · مايو إلى ديسمبر 2026</span></h3>
-      <p class="note top"><span data-l="en">All 40 projects, one line each. Open a row for the work done; the 8 technical office rows carry a label.</span> <span data-l="ar">المشاريع الأربعون، سطر لكل مشروع. افتح السطر لتفاصيل العمل المنفذ، وصفوف المكتب الفني الثمانية عليها علامة.</span></p>
+      <p class="note top"><span data-l="en">All 40 projects, one line each. Open a row for the work done; the 7 technical office rows carry a label.</span> <span data-l="ar">المشاريع الأربعون، سطر لكل مشروع. افتح السطر لتفاصيل العمل المنفذ، وصفوف المكتب الفني السبعة عليها علامة.</span></p>
       <div class="flt" role="group" aria-label="Filter the register">
           <button type="button" data-f="all" aria-pressed="true"><span data-l="en">All</span> <span data-l="ar">الكل</span> <b>40</b></button>
-          <button type="button" data-f="site" aria-pressed="false"><span data-l="en">On site</span> <span data-l="ar">بالموقع</span> <b>32</b></button>
-          <button type="button" data-f="office" aria-pressed="false"><span data-l="en">Technical office</span> <span data-l="ar">مكتب فني</span> <b>8</b></button>
+          <button type="button" data-f="site" aria-pressed="false"><span data-l="en">On site</span> <span data-l="ar">بالموقع</span> <b>33</b></button>
+          <button type="button" data-f="office" aria-pressed="false"><span data-l="en">Technical office</span> <span data-l="ar">مكتب فني</span> <b>7</b></button>
           <button type="button" data-f="knx" aria-pressed="false"><span data-l="en">KNX</span> <span data-l="ar">KNX</span> <b>4</b></button>
           <button type="button" data-f="ctl" aria-pressed="false"><span data-l="en">Wireless control</span> <span data-l="ar">تحكم لاسلكي</span> <b>25</b></button>
           <button type="button" data-f="cctv" aria-pressed="false"><span data-l="en">Cameras</span> <span data-l="ar">كاميرات</span> <b>9</b></button>
@@ -1028,13 +1038,13 @@ summary::-webkit-details-marker{display:none}
               <div class="rb"><p data-l="en">Three switch faults and an access point fixed, both gates installed and three rooms handed over with client training; on 22 October: two smart door openers, three more access points, sun-set and per-zone scenes, and a gate-opener fault traced to the motor board. In November: a stopped gate traced to dust on its photocell, the outdoor intercom unit mounted, and the roof shutter module installed.</p>
               <p data-l="ar">حل ثلاثة أعطال مفاتيح ونقطة وصول، وتركيب البوابتين، وتسليم ثلاث غرف مع تدريب العميل، ثم في 22 أكتوبر: دور أوبنر سمارت عدد 2، وثلاث نقاط وصول إضافية، وسيناريوهات لكل منطقة وسيناريو ترحيبي مع غروب الشمس، وتتبّع عطل فتّاحة البوابة حتى بوردة الموتور. وفي نوفمبر: تشخيص توقف بوابة بسبب غبار على الفوتوسيل، وتركيب وحدة الإنتركم الخارجية، وتركيب وحدة شتر الروف.</p></div>
             </details>
-            <details class="rr" data-t="office ctl">
+            <details class="rr" data-t="site ctl">
               <summary><span class="ref">P-20</span>
                 <span class="site"><b><span data-l="en">Smart hotel rooms</span> <span data-l="ar">غرف فندقية ذكية</span></b> <small><span data-l="en">Luxor</span> <span data-l="ar">الأقصر</span></small></span>
                 <span class="rsys"><span data-l="en">Hotel · Zigbee 3.0, DND panels</span> <span data-l="ar">فندقي · Zigbee 3.0، لوحات DND</span></span>
-                <span class="kind"><span class="pill"><span data-l="en">Technical office</span> <span data-l="ar">مكتب فني</span></span></span></summary>
-              <div class="rb"><p data-l="en">Two days: quotation reviewed, DND terminals mapped on the device, datasheets and a signed rough-in checklist for the electrician. Featured above.</p>
-              <p data-l="ar">يومان: مراجعة عرض السعر، وتحديد أطراف لوحة DND على الجهاز، وداتا شيتس وتشيك ليست تأسيس بخانات توقيع للكهربائي. التفاصيل في الأعلى.</p></div>
+                <span class="kind"></span></summary>
+              <div class="rb"><p data-l="en">Two days in the technical office: quotation reviewed, DND terminals mapped on the device, datasheets, and a rough-in checklist with signature boxes for the electrician. Then a rough-in visit to the site in Luxor. Featured above.</p>
+              <p data-l="ar">يومان بالمكتب الفني: مراجعة عرض السعر، وتحديد أطراف لوحة DND على الجهاز، وداتا شيتس، وتشيك ليست تأسيس بخانات توقيع للكهربائي. ثم زيارة تأسيس للموقع بالأقصر. التفاصيل في الأعلى.</p></div>
             </details>
             <details class="rr" data-t="office knx">
               <summary><span class="ref">P-21</span>
@@ -1468,10 +1478,6 @@ summary::-webkit-details-marker{display:none}
             </ul>
             <p class="stack"><bdi>Firebase Auth · Firestore · Storage · GitHub Pages</bdi></p>
           </div>
-          <div class="lk">
-            <a class="link" href="https://abdellrahmanahmed.github.io/era-suite/survey.html" target="_blank" rel="noopener"><span data-l="en">Try the survey tool</span> <span data-l="ar">جرّب أداة المعاينة</span><svg class="arr" aria-hidden="true"><use href="#i-arr"/></svg></a>
-            <a class="link" href="https://abdellrahmanahmed.github.io/era-suite/" target="_blank" rel="noopener"><span data-l="en">Open the app (Google sign-in)</span> <span data-l="ar">افتح التطبيق (بحساب Google)</span><svg class="arr" aria-hidden="true"><use href="#i-arr"/></svg></a>
-          </div>
           <div class="shots">
             <figure style="--r:1.5500"><a href="shots/era-dashboard.webp" target="_blank" rel="noopener"><img src="shots/era-dashboard.webp" width="1240" height="800" loading="lazy" decoding="async" alt="ERA Suite dashboard: monthly totals, eight-week activity chart and work by track"></a><figcaption><span data-l="en">Dashboard</span> <span data-l="ar">لوحة التحكم</span></figcaption></figure>
             <figure style="--r:0.4621"><a href="shots/era-visit.webp" target="_blank" rel="noopener"><img src="shots/era-visit.webp" width="780" height="1688" loading="lazy" decoding="async" alt="ERA Suite on a phone: step 7 of 14 of a site visit report"></a><figcaption><span data-l="en">Visit report, step by step</span> <span data-l="ar">تقرير الزيارة خطوة بخطوة</span></figcaption></figure>
@@ -1733,9 +1739,11 @@ summary::-webkit-details-marker{display:none}
   <div class="wrap foot">
     <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span> <b><bdi>ABDO L SA3!DY</bdi></b></a>
     <span class="ver"><span data-l="en">Earlier versions</span> <span data-l="ar">إصدارات سابقة</span> <a href="v2/">v2</a> <a href="v1/">v1</a></span>
-    <span><bdi>© 2026 Eng. Abdelrahman Ahmed Abdeldaim · v3.15</bdi></span>
+    <span><bdi>© 2026 Eng. Abdelrahman Ahmed Abdeldaim · v3.16</bdi></span>
   </div>
 </footer>
+
+<button class="up" id="up" type="button"><svg aria-hidden="true"><use href="#i-up"/></svg><span class="vh"><span data-l="en">Back to top</span> <span data-l="ar">لأول الصفحة</span></span></button>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
@@ -1780,6 +1788,17 @@ summary::-webkit-details-marker{display:none}
       rows.forEach(function(r){r.hidden=f!=='all'&&(' '+r.getAttribute('data-t')+' ').indexOf(' '+f+' ')<0});
       groups.forEach(function(g,i){var any=!!g.querySelector('.rr:not([hidden])');g.hidden=!any;g.open=f==='all'?start[i]:any});
     })});
+  }
+  /* back to top */
+  var up=document.getElementById('up');
+  if(up){
+    var upOn=function(){up.classList.toggle('on',window.scrollY>window.innerHeight*.9)};
+    window.addEventListener('scroll',upOn,{passive:true});window.addEventListener('resize',upOn);upOn();
+    up.addEventListener('click',function(){
+      var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({top:0,behavior:calm?'auto':'smooth'});
+      var home=document.querySelector('.nav .brand');if(home)home.focus({preventScroll:true});
+    });
   }
   /* printing shows everything that is folded */
   window.addEventListener('beforeprint',function(){document.querySelectorAll('details:not([open])').forEach(function(d){d.setAttribute('data-p','');d.open=true})});

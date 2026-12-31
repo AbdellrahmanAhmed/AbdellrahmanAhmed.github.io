@@ -8,7 +8,7 @@ Live: https://abdellrahmanahmed.github.io/
 
 | Version | Path | Description |
 |---|---|---|
-| v3.15 (current) | `/` | Open to work; 40 projects from May to December 2026 (P-01 to P-40) in a filterable register, KNX on site, Hikvision HCSA certificates |
+| v3.16 (current) | `/` | Open to work; 40 projects from May to December 2026 (P-01 to P-40) in a filterable register, KNX on site, Hikvision HCSA certificates |
 | v2.0.0 (archived) | [`/v2/`](https://abdellrahmanahmed.github.io/v2/) | Single-file bilingual (English / Arabic) page focused on wireless smart home field work |
 | v1.0.0 (archived) | [`/v1/`](https://abdellrahmanahmed.github.io/v1/) | Original Flutter web portfolio, kept as built in March 2025 |
 

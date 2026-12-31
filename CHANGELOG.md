@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.16 — 2026-12-31
+- Back to top: a round button at the bottom centre that appears after the first screen, in both languages and themes.
+- ERA Suite card: the links to the live app and the survey tool are removed; the screenshots stay.
+- P-20 (smart hotel rooms, Luxor) was technical office work and a rough-in visit, so it now counts as on site: 33 on site and 7 in the technical office, and the probation card reads 7 + 4.
+- Fixed: the turning ring around the portrait could push the page a few pixels sideways on phones.
+
 ## v3.15 — 2026-12-31
 - Two ways in, right under the numbers: "Hire me" (one proof each for field work, KNX, technical office and software, and a button to ask for the CV) and "Smart home services". Contact carries the same two buttons.
 - Numbers that add up: 40 = 17 + 11 + 9 projects in the three periods + 3 technical office reports. 32 are on site and 8 are technical office output (P-20 to P-23, P-27, P-38 to P-40). The probation card now shows its 11 register projects; the old "9 installation sites" was a work log count that could not be matched to the register rows.
