@@ -161,6 +161,8 @@ footer{padding-block:0 calc(36px + env(safe-area-inset-bottom,0px));color:var(--
 .build .bimg{position:relative;display:block;min-height:320px;background:var(--panel-2);border-inline-start:1px solid var(--line)}
 .build .bimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 85%}
 .build .cta{margin-top:2px}
+.build .play{position:absolute;inset-inline-start:16px;bottom:16px;direction:ltr;display:inline-flex;align-items:center;gap:6px;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(15,13,12,.86);color:#efe7dd;font:500 .8rem/1 var(--font-mono)}
+.build .play svg{width:18px;height:18px;color:#d08a4e}
 @media (max-width:860px){.build{grid-template-columns:1fr}.build .bimg{order:-1;min-height:0;aspect-ratio:4/5;border-inline-start:0;border-bottom:1px solid var(--line)}}
 
 .pill [data-l="ar"],.status [data-l="ar"]{font-family:var(--font-body);letter-spacing:0}
@@ -194,9 +196,9 @@ footer{padding-block:0 calc(36px + env(safe-area-inset-bottom,0px));color:var(--
             <li><span data-l="en">I did the tracing, wiring, signal recording and testing on the machine; the code was written with help from Claude</span> <span data-l="ar">القياس والتوصيل وتسجيل الإشارات والتجربة على الغسالة شغلي، والكود بمساعدة Claude</span></li>
           </ul>
           <p class="res"><b><span data-l="en">Result</span> <span data-l="ar">النتيجة</span></b> <span data-l="en">Working at home, now on version 1.17, and still being improved.</span> <span data-l="ar">تعمل في البيت، وهي الآن على نسخة 1.17، وما زلت أحسّنها.</span></p>
-          <div class="cta"><a class="btn" href="washing-machine/"><span data-l="en">See how it works</span> <span data-l="ar">شاهد طريقة عملها</span></a></div>
+          <div class="cta"><a class="btn" href="washing-machine/"><span data-l="en">Video and how it works</span> <span data-l="ar">الفيديو وطريقة عملها</span></a></div>
         </div>
-        <a class="bimg" href="washing-machine/" tabindex="-1" aria-hidden="true"><img src="washing-machine/phone-and-machine.webp" width="764" height="1102" loading="lazy" decoding="async" alt=""></a>
+        <a class="bimg" href="washing-machine/" tabindex="-1" aria-hidden="true"><img src="washing-machine/phone-and-machine.webp" width="764" height="1102" loading="lazy" decoding="async" alt=""><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>0:40</span></a>
       </article>
   <h2 class="sub"><span data-l="en">In progress and planned</span> <span data-l="ar">قيد التنفيذ ومخطط له</span></h2>
   <div class="rnd">

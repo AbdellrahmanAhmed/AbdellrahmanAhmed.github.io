@@ -142,6 +142,15 @@ li::marker{color:var(--copper)}
 .two.even{grid-template-columns:repeat(2,minmax(0,1fr))}
 .two>*{min-width:0}
 .phone{max-width:300px;justify-self:center}
+section[id]{scroll-margin-top:76px}
+.vid{grid-template-columns:minmax(0,380px) minmax(0,1fr)}
+.player video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid var(--line);border-radius:12px}
+.chap{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+.chap button{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:8px;width:100%;text-align:start;padding:13px 4px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--fg);font:400 var(--step-0)/1.5 var(--font-body);cursor:pointer}
+.chap button:hover{background:var(--copper-soft)}
+.chap b{font-family:var(--font-mono);font-weight:500;color:var(--copper)}
+.chap [aria-current="true"]{background:var(--copper-soft)}
+.cap{margin-top:12px;color:var(--muted);font-size:var(--step--1)}
 /* the signature: what the board reads in each state, drawn as two traces */
 .states{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:28px}
 .st{background:var(--panel);padding:22px;min-width:0}
@@ -170,7 +179,8 @@ li::marker{color:var(--copper)}
 .btn svg{width:18px;height:18px}
 footer{padding-block:26px calc(36px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:var(--step--1)}
 @media (max-width:860px){
-  .hero,.two,.two.even{grid-template-columns:1fr}
+  .hero,.two,.two.even,.vid{grid-template-columns:1fr}
+  .player{max-width:380px;width:100%;justify-self:center}
   .hero figure{max-width:440px}
   .nums,.states{grid-template-columns:repeat(2,minmax(0,1fr))}
   .nums div:nth-child(3){border-inline-start:0;padding-inline-start:0}
@@ -196,6 +206,7 @@ footer{padding-block:26px calc(36px + env(safe-area-inset-bottom,0px));color:var
       <h1><span data-l="en">A regular washing machine, <em>run from my phone</em></span> <span data-l="ar">غسالة عادية <em>أتحكم فيها من الموبايل</em></span></h1>
       <p class="lead"><span data-l="en">The machine never had any connection. An ESP32 inside it now shows its state, the door and the time left on a web page, and presses Start/Pause for me. Its own board still runs the wash.</span> <span data-l="ar">غسالة بدون أي اتصال. ركّبت داخلها ESP32 يعرض حالتها والباب والوقت المتبقي على صفحة ويب، ويضغط زر Start/Pause بدلًا مني. ولوحة الغسالة نفسها ما زالت تدير الغسيل.</span></p>
       <p class="live"><span data-l="en">Working on the machine at home and still being improved. Everything stays on the home Wi‑Fi, with no cloud.</span> <span data-l="ar">تعمل فعلًا على غسالة البيت وما زلت أحسّنها. كل شيء على Wi‑Fi البيت، بدون سحابة.</span></p>
+      <p class="cta"><a class="btn primary" href="#video"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span data-l="en">Watch it work · 0:40</span> <span data-l="ar">شاهدها تعمل · 40 ثانية</span></a></p>
     </div>
     <figure><img src="phone-and-machine.webp" width="764" height="1102" alt="A phone showing 2:12 left and the Start/Pause button, above the washing machine whose own display also reads 2:12">
       <figcaption><span data-l="en">The page and the machine, both at 2:12.</span> <span data-l="ar">الصفحة والغسالة، كلاهما على 2:12.</span></figcaption></figure>
@@ -207,6 +218,16 @@ footer{padding-block:26px calc(36px + env(safe-area-inset-bottom,0px));color:var
     <div><dt>2</dt><dd><span data-l="en">Signals read from the machine: display and door lock</span> <span data-l="ar">إشارتان من الغسالة: الشاشة وقفل الباب</span></dd></div>
     <div><dt><bdi dir="ltr">~500</bdi></dt><dd><span data-l="en">EGP for the parts, both chargers and the wires included</span> <span data-l="ar">جنيه تقريبًا للقطع، شاملة الشاحنين والأسلاك</span></dd></div>
   </dl>
+
+  <section class="two vid" id="video">
+    <figure class="player"><video id="demo" controls playsinline preload="none" poster="demo-poster.webp" width="720" height="1280" aria-label="Demo: pausing the washing machine from the phone"><source src="demo.mp4" type="video/mp4"><a href="demo.mp4">demo.mp4</a></video></figure>
+    <div>
+      <h2><span data-l="en">Watch it work</span> <span data-l="ar">شاهدها تعمل</span></h2>
+      <p class="p"><span data-l="en">One run on the real machine, with Arabic and English captions. Tap a moment to jump to it.</span> <span data-l="ar">تجربة على الغسالة الحقيقية، بشرح على الشاشة بالعربي والإنجليزي. اضغط على أي لحظة لتنتقل إليها.</span></p>
+      <ol class="chap"><li><button type="button" data-t="5.5"><b><bdi>0:05</bdi></b> <span data-l="en">The machine is switched on</span> <span data-l="ar">تشغيل الغسالة</span></button></li> <li><button type="button" data-t="7.5"><b><bdi>0:07</bdi></b> <span data-l="en">The page follows it and shows 2:12</span> <span data-l="ar">الصفحة تتابعها وتعرض 2:12</span></button></li> <li><button type="button" data-t="10"><b><bdi>0:10</bdi></b> <span data-l="en">Start is pressed on the machine</span> <span data-l="ar">ضغطة Start على الغسالة</span></button></li> <li><button type="button" data-t="13.3"><b><bdi>0:13</bdi></b> <span data-l="en">The door locks, so the page knows the wash began</span> <span data-l="ar">الباب يُقفل، فتعرف الصفحة أن الغسيل بدأ</span></button></li> <li><button type="button" data-t="16"><b><bdi>0:16</bdi></b> <span data-l="en">Pause from the phone, and the machine stops</span> <span data-l="ar">ضغطة Pause من الموبايل، والغسالة تتوقف</span></button></li> <li><button type="button" data-t="21"><b><bdi>0:21</bdi></b> <span data-l="en">Start again, and both are back in step</span> <span data-l="ar">ضغطة Start مرة أخرى، وكلاهما متطابق من جديد</span></button></li> <li><button type="button" data-t="28"><b><bdi>0:28</bdi></b> <span data-l="en">The ESP32 inside</span> <span data-l="ar">لوحة ESP32 من الداخل</span></button></li></ol>
+      <p class="cap"><span data-l="en">The waits are sped up, and marked on the video.</span> <span data-l="ar">فترات الانتظار مسرّعة ومكتوب عليها في الفيديو.</span></p>
+    </div>
+  </section>
 
   <section class="two">
     <div>
@@ -275,7 +296,13 @@ footer{padding-block:26px calc(36px + env(safe-area-inset-bottom,0px));color:var
 </div></div>
 <footer><div class="wrap"><bdi>© 2027 Eng. Abdelrahman Ahmed Abdeldaim</bdi></div></footer>
 <script>
-(function(){var r=document.documentElement,b=document.getElementById('langBtn');b.addEventListener('click',function(){var l=r.getAttribute('data-lang')==='ar'?'en':'ar';r.setAttribute('data-lang',l);r.setAttribute('lang',l);r.setAttribute('dir',l==='ar'?'rtl':'ltr');try{localStorage.setItem('abdo-lang',l)}catch(e){}})})();
+(function(){var r=document.documentElement,b=document.getElementById('langBtn');b.addEventListener('click',function(){var l=r.getAttribute('data-lang')==='ar'?'en':'ar';r.setAttribute('data-lang',l);r.setAttribute('lang',l);r.setAttribute('dir',l==='ar'?'rtl':'ltr');try{localStorage.setItem('abdo-lang',l)}catch(e){}})
+var v=document.getElementById('demo'),c=[].slice.call(document.querySelectorAll('.chap button'));
+c.forEach(function(x){x.addEventListener('click',function(){var to=+x.getAttribute('data-t'),go=function(){v.currentTime=to};
+if(v.readyState>0)go();else v.addEventListener('loadedmetadata',go,{once:true});
+var p=v.play();if(p&&p.catch)p.catch(function(){});
+if(window.innerWidth<=860)v.scrollIntoView({block:'center'})})});
+v.addEventListener('timeupdate',function(){var n=-1;c.forEach(function(x,i){if(v.currentTime>=+x.getAttribute('data-t')-.05)n=i});c.forEach(function(x,i){if(i===n)x.setAttribute('aria-current','true');else x.removeAttribute('aria-current')})})})();
 </script>
 </body>
 </html>

@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.19 — 2027-01-01
+- Washing machine page: a 40-second demo video on the real machine, with seven tappable moments beside it. It loads only when played.
+- The project card on the main page and on `/lab/` carries a video mark.
+
 ## v3.18 — 2027-01-01
 - "Learning and building" is now in the top bar, and has its own page at `/lab/` that gathers the personal projects, with its own link preview.
 - The washing machine page moved from `/washing-machine/` to `/lab/washing-machine/`. Future personal projects go under `/lab/<name>/` the same way.
