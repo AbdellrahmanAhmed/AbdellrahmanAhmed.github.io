@@ -2,6 +2,7 @@
 
 ## v3.20 — 2027-01-01
 - Software: one item that was only hosted on my account, not my own work, is removed with its screenshot. "A tool for every stage" now has seven stages.
+- The same item is removed from the archived v2 page; nothing else in `/v2/` changed.
 
 ## v3.19 — 2027-01-01
 - Washing machine page: a 40-second demo video on the real machine, with seven tappable moments beside it. It loads only when played.
