@@ -523,6 +523,14 @@ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 .build .play{position:absolute;inset-inline-start:16px;bottom:16px;direction:ltr;display:inline-flex;align-items:center;gap:6px;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(15,13,12,.86);color:#efe7dd;font:500 .8rem/1 var(--font-mono)}
 .build .play svg{width:18px;height:18px;color:#d08a4e}
 @media (max-width:860px){.build{grid-template-columns:1fr}.build .bimg{order:-1;min-height:0;aspect-ratio:4/5;border-inline-start:0;border-bottom:1px solid var(--line)}}
+/* ---------- v3.21: personal projects side by side ---------- */
+.builds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.builds .build{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;margin:0}
+.builds .bimg{order:-1;min-height:0;aspect-ratio:10/11;border-inline-start:0;border-bottom:1px solid var(--line)}
+.builds .case-body{padding:clamp(20px,2.4vw,28px)}
+.builds .bimg img{object-position:50% 92%}
+.builds .bimg.ctr img{object-position:50% 50%}
+@media (max-width:860px){.builds{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 </head>
@@ -1580,6 +1588,21 @@ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
           <span data-l="ar">ما أعمل عليه خارج الشغل الميداني.</span>
         </p>
       </div>
+      <div class="builds">
+      <article class="case build" id="room">
+        <div class="case-body">
+          <div class="case-meta"><span class="pill"><span data-l="en">Personal project</span> <span data-l="ar">مشروع شخصي</span></span> <span class="pill"><span data-l="en">Since Dec 2026</span> <span data-l="ar">منذ ديسمبر 2026</span></span></div>
+          <h3><span data-l="en">One board that runs my room</span> <span data-l="ar">لوحة واحدة تدير غرفتي</span></h3>
+          <p data-l="en">An ESP32 works as the air conditioner remote, runs a colour light strip and shows the time, temperature and humidity. I use it from a web page or an Android app, with no cloud.</p>
+          <p data-l="ar">بوردة ESP32 تعمل كريموت للتكييف، وتتحكم في شريط إضاءة ملوّن، وتعرض الوقت والحرارة والرطوبة. أستخدمها من صفحة ويب أو تطبيق أندرويد، بدون سحابة.</p>
+          <ul>
+            <li><span data-l="en">I chose the parts, wired everything and tested it in the room; the code was written with help from Claude</span> <span data-l="ar">اختيار القطع والتوصيل والتجربة في الغرفة شغلي، والكود بمساعدة Claude</span></li>
+          </ul>
+          <p class="res"><b><span data-l="en">Result</span> <span data-l="ar">النتيجة</span></b> <span data-l="en">Working in my room, and linked to the washing machine: it shows when the wash is done.</span> <span data-l="ar">تعمل في غرفتي، ومربوطة بالغسالة: تعرض تنبيهًا عند انتهاء الغسيل.</span></p>
+          <div class="cta"><a class="btn" href="lab/smart-room/"><span data-l="en">See how it works</span> <span data-l="ar">شاهد طريقة عملها</span></a></div>
+        </div>
+        <a class="bimg ctr" href="lab/smart-room/" tabindex="-1" aria-hidden="true"><img src="lab/smart-room/oled.webp" width="1100" height="794" loading="lazy" decoding="async" alt=""></a>
+      </article>
       <article class="case build" id="washer">
         <div class="case-body">
           <div class="case-meta"><span class="pill"><span data-l="en">Personal project</span> <span data-l="ar">مشروع شخصي</span></span> <span class="pill"><span data-l="en">Dec 2026</span> <span data-l="ar">ديسمبر 2026</span></span></div>
@@ -1587,7 +1610,6 @@ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
           <p data-l="en">An ESP32 inside my own washing machine shows its state, the door and the time left on a web page, and starts, pauses or delays the wash. It all stays on the home Wi‑Fi, with no cloud.</p>
           <p data-l="ar">ركّبت ESP32 داخل غسالة البيت، فأصبحت صفحة ويب تعرض حالتها والباب والوقت المتبقي، وتبدأ الغسيل أو توقفه مؤقتًا أو تؤخره. كل شيء على Wi‑Fi البيت بدون سحابة.</p>
           <ul>
-            <li><span data-l="en">No schematic and no soldering on the display: the state comes from two signals the machine already had, its display and its door lock</span> <span data-l="ar">بدون مخطط وبدون لحام على الشاشة: الحالة تُقرأ من إشارتين موجودتين أصلًا، الشاشة وقفل الباب</span></li>
             <li><span data-l="en">I did the tracing, wiring, signal recording and testing on the machine; the code was written with help from Claude</span> <span data-l="ar">القياس والتوصيل وتسجيل الإشارات والتجربة على الغسالة شغلي، والكود بمساعدة Claude</span></li>
           </ul>
           <p class="res"><b><span data-l="en">Result</span> <span data-l="ar">النتيجة</span></b> <span data-l="en">Working at home, now on version 1.17, and still being improved.</span> <span data-l="ar">تعمل في البيت، وهي الآن على نسخة 1.17، وما زلت أحسّنها.</span></p>
@@ -1595,6 +1617,7 @@ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
         </div>
         <a class="bimg" href="lab/washing-machine/" tabindex="-1" aria-hidden="true"><img src="lab/washing-machine/phone-and-machine.webp" width="764" height="1102" loading="lazy" decoding="async" alt=""><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>0:40</span></a>
       </article>
+      </div>
       <div class="rnd">
         <article class="lab">
           <span class="status wip"><span data-l="en">In progress</span> <span data-l="ar">قيد التنفيذ</span></span>
@@ -1759,7 +1782,7 @@ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
   <div class="wrap foot">
     <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span> <b><bdi>ABDO L SA3!DY</bdi></b></a>
     <span class="ver"><span data-l="en">Earlier versions</span> <span data-l="ar">إصدارات سابقة</span> <a href="v2/">v2</a> <a href="v1/">v1</a></span>
-    <span><bdi>© 2026 Eng. Abdelrahman Ahmed Abdeldaim · v3.20</bdi></span>
+    <span><bdi>© 2026 Eng. Abdelrahman Ahmed Abdeldaim · v3.21</bdi></span>
   </div>
 </footer>
 

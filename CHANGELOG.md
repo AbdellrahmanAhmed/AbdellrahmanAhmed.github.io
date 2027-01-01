@@ -1,5 +1,10 @@
 # Changelog
 
+## v3.21 — 2027-01-01
+- New personal project at `/lab/smart-room/`: one ESP32 board that works as the air conditioner remote, runs a light strip and shows the room temperature, with an Android app. Own page in both languages, own link preview, real photos and the wiring diagram.
+- The page says what works in the room, what is only tested on a simulator so far, and which part was done with help from Claude.
+- "Learning and building" shows the personal projects side by side. The washing machine and the room panel link to each other.
+
 ## v3.20 — 2027-01-01
 - Software: one item that was only hosted on my account, not my own work, is removed with its screenshot. "A tool for every stage" now has seven stages.
 - The same item is removed from the archived v2 page; nothing else in `/v2/` changed.

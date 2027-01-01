@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Personal projects by Eng. Abdelrahman Ahmed Abdeldaim: what I build and learn outside site work, starting with a regular washing machine run from a phone.">
+<meta name="description" content="Personal projects by Eng. Abdelrahman Ahmed Abdeldaim: what I build and learn outside site work, from a regular washing machine run from a phone to one board that runs the whole room.">
 <meta name="author" content="Abdelrahman Ahmed Abdeldaim">
 <link rel="canonical" href="https://abdellrahmanahmed.github.io/lab/">
 <meta property="og:title" content="Learning and building · أتعلمه وأبنيه">
-<meta property="og:description" content="Personal projects by Eng. Abdelrahman Ahmed Abdeldaim: what I build and learn outside site work, starting with a regular washing machine run from a phone.">
+<meta property="og:description" content="Personal projects by Eng. Abdelrahman Ahmed Abdeldaim: what I build and learn outside site work, from a regular washing machine run from a phone to one board that runs the whole room.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abdellrahmanahmed.github.io/lab/">
 <meta property="og:site_name" content="ABDO L SA3!DY">
@@ -161,6 +161,8 @@ footer{padding-block:0 calc(36px + env(safe-area-inset-bottom,0px));color:var(--
 .build .bimg{position:relative;display:block;min-height:320px;background:var(--panel-2);border-inline-start:1px solid var(--line)}
 .build .bimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 85%}
 .build .cta{margin-top:2px}
+.build .bimg.ctr img{object-position:50% 50%}
+@media (max-width:860px){.build .bimg.ctr{aspect-ratio:4/3!important}}
 .build .play{position:absolute;inset-inline-start:16px;bottom:16px;direction:ltr;display:inline-flex;align-items:center;gap:6px;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(15,13,12,.86);color:#efe7dd;font:500 .8rem/1 var(--font-mono)}
 .build .play svg{width:18px;height:18px;color:#d08a4e}
 @media (max-width:860px){.build{grid-template-columns:1fr}.build .bimg{order:-1;min-height:0;aspect-ratio:4/5;border-inline-start:0;border-bottom:1px solid var(--line)}}
@@ -185,6 +187,21 @@ footer{padding-block:0 calc(36px + env(safe-area-inset-bottom,0px));color:var(--
     <p class="lead"><span data-l="en">What I build and learn outside site work. Each working build gets its own page here.</span> <span data-l="ar">ما أبنيه وأتعلمه خارج الشغل الميداني. وكل مشروع يعمل فعلًا له صفحة خاصة هنا.</span></p>
   </div>
   <!-- PROJECTS: newest first. A new project = one more <article class="case build"> linking to lab/<name>/ -->
+  <article class="case build" id="smart-room">
+        <div class="case-body">
+          <div class="case-meta"><span class="pill"><span data-l="en">Personal project</span> <span data-l="ar">مشروع شخصي</span></span> <span class="pill"><span data-l="en">Since Dec 2026</span> <span data-l="ar">منذ ديسمبر 2026</span></span></div>
+          <h2><span data-l="en">One board that runs my room</span> <span data-l="ar">لوحة واحدة تدير غرفتي</span></h2>
+          <p data-l="en">An ESP32 works as the air conditioner remote, runs a colour light strip and shows the time, temperature and humidity. I use it from a web page or an Android app, with no cloud.</p>
+          <p data-l="ar">بوردة ESP32 تعمل كريموت للتكييف، وتتحكم في شريط إضاءة ملوّن، وتعرض الوقت والحرارة والرطوبة. أستخدمها من صفحة ويب أو تطبيق أندرويد، بدون سحابة.</p>
+          <ul>
+            <li><span data-l="en">When the code space was nearly full, measuring it freed about 126 KB without dropping a feature</span> <span data-l="ar">لما قاربت مساحة الكود على النفاد، وفّر القياس نحو 126KB بدون حذف أي ميزة</span></li>
+            <li><span data-l="en">I chose the parts, wired everything and tested it in the room; the code was written with help from Claude</span> <span data-l="ar">اختيار القطع والتوصيل والتجربة في الغرفة شغلي، والكود بمساعدة Claude</span></li>
+          </ul>
+          <p class="res"><b><span data-l="en">Result</span> <span data-l="ar">النتيجة</span></b> <span data-l="en">Working in my room, and linked to the washing machine: it shows when the wash is done.</span> <span data-l="ar">تعمل في غرفتي، ومربوطة بالغسالة: تعرض تنبيهًا عند انتهاء الغسيل.</span></p>
+          <div class="cta"><a class="btn" href="smart-room/"><span data-l="en">See how it works</span> <span data-l="ar">شاهد طريقة عملها</span></a></div>
+        </div>
+        <a class="bimg ctr" href="smart-room/" tabindex="-1" aria-hidden="true"><img src="smart-room/oled.webp" width="1100" height="794" loading="lazy" decoding="async" alt=""></a>
+      </article>
   <article class="case build" id="washing-machine">
         <div class="case-body">
           <div class="case-meta"><span class="pill"><span data-l="en">Personal project</span> <span data-l="ar">مشروع شخصي</span></span> <span class="pill"><span data-l="en">Dec 2026</span> <span data-l="ar">ديسمبر 2026</span></span></div>
