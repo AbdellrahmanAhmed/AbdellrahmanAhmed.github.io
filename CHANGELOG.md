@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.18 — 2027-01-01
+- "Learning and building" is now in the top bar, and has its own page at `/lab/` that gathers the personal projects, with its own link preview.
+- The washing machine page moved from `/washing-machine/` to `/lab/washing-machine/`. Future personal projects go under `/lab/<name>/` the same way.
+
 ## v3.17 — 2027-01-01
 - New personal project in "Learning and building": a regular washing machine run from a phone with an ESP32, with a real photo.
 - It has its own bilingual page at `/washing-machine/`, with its own link preview (`og.jpg`), so it can be shared alone. It covers what it does, how the state is read, the parts, measured figures, what is not done yet, and which part was done with help from Claude.

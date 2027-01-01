@@ -8,7 +8,7 @@ Live: https://abdellrahmanahmed.github.io/
 
 | Version | Path | Description |
 |---|---|---|
-| v3.17 (current) | `/` | Open to work; 40 projects from May to December 2026 (P-01 to P-40) in a filterable register, KNX on site, Hikvision HCSA certificates |
+| v3.18 (current) | `/` | Open to work; 40 projects from May to December 2026 (P-01 to P-40) in a filterable register, KNX on site, Hikvision HCSA certificates |
 | v2.0.0 (archived) | [`/v2/`](https://abdellrahmanahmed.github.io/v2/) | Single-file bilingual (English / Arabic) page focused on wireless smart home field work |
 | v1.0.0 (archived) | [`/v1/`](https://abdellrahmanahmed.github.io/v1/) | Original Flutter web portfolio, kept as built in March 2025 |
 
@@ -16,7 +16,7 @@ The original v1 files are also preserved unchanged on the branch [`v1-flutter`](
 
 The page is one `index.html` with its styles, script, portrait and logo inside it. The software screenshots are separate files in `/shots/` and show demo data.
 
-The washing machine project has its own page in [`/washing-machine/`](https://abdellrahmanahmed.github.io/washing-machine/).
+Personal projects live under [`/lab/`](https://abdellrahmanahmed.github.io/lab/), one folder each, e.g. [`/lab/washing-machine/`](https://abdellrahmanahmed.github.io/lab/washing-machine/). To add one: create `/lab/<name>/index.html` with its own `og.jpg`, then add its card to `/lab/index.html` and to the "Learning and building" section of the main page.
 
 ## Contact
 
