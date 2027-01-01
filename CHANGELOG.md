@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.20 — 2027-01-01
+- Software: one item that was only hosted on my account, not my own work, is removed with its screenshot. "A tool for every stage" now has seven stages.
+
 ## v3.19 — 2027-01-01
 - Washing machine page: a 40-second demo video on the real machine, with seven tappable moments beside it. It loads only when played.
 - The project card on the main page and on `/lab/` carries a video mark.
@@ -15,7 +18,7 @@
 
 ## v3.16 — 2026-12-31
 - Back to top: a round button at the bottom centre that appears after the first screen, in both languages and themes.
-- ERA Suite card: the links to the live app and the survey tool are removed; the screenshots stay.
+- ERA Suite card: the link to the live app is removed; the screenshots stay.
 - P-20 (smart hotel rooms, Luxor) was technical office work and a rough-in visit, so it now counts as on site: 33 on site and 7 in the technical office, and the probation card reads 7 + 4.
 - Fixed: the turning ring around the portrait could push the page a few pixels sideways on phones.
 
@@ -25,7 +28,7 @@
 - Project register: one line per project, details on tap, grouped by period, with filters (on site, technical office, KNX, wireless control, cameras, networks, intercom and locks, voice and audio). No project was removed.
 - "Latest sites" is now "Featured projects": shorter text and a result on each card.
 - Problems solved: six up front and seven folded. The smaller tools and half of the technical writing list are folded the same way.
-- Software: real ERA Suite screens with demo data (in `/shots/`, loaded only when the visitor reaches them), a direct link to the survey tool, and a status label on the main tools.
+- Software: real ERA Suite screens with demo data (in `/shots/`, loaded only when the visitor reaches them), and a status label on the main tools.
 - Wording: CCTV and intercom no longer share the label "Security"; KNX, ETS6, PoE, NVR, ELV, OCR and DND are explained in place; long paragraphs split; one spelling for Latin words after the Arabic article; names, skills and the two languages are separated in the source, so search engines and AI readers no longer see them glued together.
 - Phones: section links under the header, and a page about a quarter shorter.
 
