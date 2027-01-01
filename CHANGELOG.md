@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.22 — 2027-01-01
+- Smart room project: air conditioner by room temperature, switch-off when the room is empty, learned habits and the wake-up light now work in the room. Only automatic brightness and music lights are still to come.
+
 ## v3.21 — 2027-01-01
 - New personal project at `/lab/smart-room/`: one ESP32 board that works as the air conditioner remote, runs a light strip and shows the room temperature, with an Android app. Own page in both languages, own link preview, real photos and the wiring diagram.
 - The page says what works in the room, what is only tested on a simulator so far, and which part was done with help from Claude.
