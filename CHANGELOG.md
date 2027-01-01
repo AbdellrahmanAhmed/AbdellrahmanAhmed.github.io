@@ -1,5 +1,10 @@
 # Changelog
 
+## v3.17 — 2027-01-01
+- New personal project in "Learning and building": a regular washing machine run from a phone with an ESP32, with a real photo.
+- It has its own bilingual page at `/washing-machine/`, with its own link preview (`og.jpg`), so it can be shared alone. It covers what it does, how the state is read, the parts, measured figures, what is not done yet, and which part was done with help from Claude.
+- It is a home project, not a client site, so the register stays at 40 projects.
+
 ## v3.16 — 2026-12-31
 - Back to top: a round button at the bottom centre that appears after the first screen, in both languages and themes.
 - ERA Suite card: the links to the live app and the survey tool are removed; the screenshots stay.
