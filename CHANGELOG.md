@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.24 — 2027-01-02
+- Smart room project: prayer times are now on the page (next prayer, its time and the time left, on the screen and in the app). New photo of the screen, new app screens, and two short silent clips of the screen and the lights. Link preview updated (`og.jpg?v=2`).
+
 ## v3.23 — 2027-01-02
 - Smart room project: the music lights are finished and tested. Only automatic brightness is still to come.
 
