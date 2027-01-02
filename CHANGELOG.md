@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.23 — 2027-01-02
+- Smart room project: the music lights are finished and tested. Only automatic brightness is still to come.
+
 ## v3.22 — 2027-01-01
 - Smart room project: air conditioner by room temperature, switch-off when the room is empty, learned habits and the wake-up light now work in the room. Only automatic brightness and music lights are still to come.
 
